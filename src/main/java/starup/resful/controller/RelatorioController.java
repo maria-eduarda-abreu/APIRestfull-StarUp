@@ -15,10 +15,7 @@ public class RelatorioController {
     @GetMapping("/esg/{empresaId}")
     public ResponseEntity<String> getRelatorioEsg(
             @PathVariable Long empresaId,
-            @RequestParam int ano) { // Pega o ano da URL, ex: /relatorios/esg/1?ano=2025
-
-        // Aqui o service faria a busca no banco, os cálculos, e retornaria um DTO
-        // Por enquanto, vamos simular a lógica que você implementará no RelatorioService:
+            @RequestParam int ano) { // Pega o ano da URL
         String relatorioSimulado = relatorioService.gerarRelatorioEsg(empresaId, ano);
 
         return ResponseEntity.ok(relatorioSimulado);

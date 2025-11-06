@@ -1,0 +1,305 @@
+{
+  "name" : "DBSNMP",
+  "SEQUENCES" : [ {
+    "SEQUENCE_NAME" : "MGMT_RESPONSE_CAPTURE_ID"
+  }, {
+    "SEQUENCE_NAME" : "MGMT_RESPONSE_SNAPSHOT_ID"
+  } ],
+  "SYNONYMS" : [ {
+    "SYNONYM_NAME" : "MGMT_BSLN",
+    "OBJECT_OWNER" : "DBSNMP",
+    "OBJECT_NAME" : "BSLN",
+    "OBJECT_TYPE" : "PACKAGE",
+    "IS_VALID" : "Y"
+  } ],
+  "MATERIALIZED_VIEWS" : [ ],
+  "VIEWS" : [ {
+    "VIEW_NAME" : "MGMT_BSLN_BASELINES",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  }, {
+    "VIEW_NAME" : "MGMT_BSLN_DATASOURCES",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  }, {
+    "VIEW_NAME" : "MGMT_BSLN_INTERVALS",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  }, {
+    "VIEW_NAME" : "MGMT_BSLN_METRICS",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  }, {
+    "VIEW_NAME" : "MGMT_BSLN_STATISTICS",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  }, {
+    "VIEW_NAME" : "MGMT_BSLN_THRESHOLD_PARMS",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  }, {
+    "VIEW_NAME" : "MGMT_RESPONSE_BASELINE",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  } ],
+  "DBLINKS" : [ ],
+  "CLUSTERS" : [ ],
+  "DIMENSIONS" : [ ],
+  "FUNCTIONS" : [ ],
+  "PROCEDURES" : [ {
+    "PROCEDURE_NAME" : "DBMS_FEATURE_EM_DIAG",
+    "IS_VALID" : "Y",
+    "IS_DEBUG" : "N",
+    "IS_DETERMINISTIC" : "Y",
+    "LANGUAGE" : "PSQL"
+  }, {
+    "PROCEDURE_NAME" : "DBMS_FEATURE_EM_GC",
+    "IS_VALID" : "Y",
+    "IS_DEBUG" : "N",
+    "IS_DETERMINISTIC" : "Y",
+    "LANGUAGE" : "PSQL"
+  }, {
+    "PROCEDURE_NAME" : "DBMS_FEATURE_EM_INT",
+    "IS_VALID" : "Y",
+    "IS_DEBUG" : "N",
+    "IS_DETERMINISTIC" : "Y",
+    "LANGUAGE" : "PSQL"
+  }, {
+    "PROCEDURE_NAME" : "DBMS_FEATURE_EM_TUNING",
+    "IS_VALID" : "Y",
+    "IS_DEBUG" : "N",
+    "IS_DETERMINISTIC" : "Y",
+    "LANGUAGE" : "PSQL"
+  }, {
+    "PROCEDURE_NAME" : "MGMT_UPDATE_DB_FEATURE_LOG",
+    "IS_VALID" : "Y",
+    "IS_DEBUG" : "N",
+    "IS_DETERMINISTIC" : "Y",
+    "LANGUAGE" : "PSQL"
+  } ],
+  "TABLES" : [ {
+    "TABLE_NAME" : "BSLN_BASELINES",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "BSLN_METRIC_DEFAULTS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "BSLN_STATISTICS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "BSLN_THRESHOLD_PARAMS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "BSLN_TIMEGROUPS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MGMT_BASELINE",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MGMT_BASELINE_SQL",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MGMT_CAPTURE",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MGMT_CAPTURE_SQL",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MGMT_DB_FEATURE_LOG",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MGMT_DB_FILE_GTT",
+    "IS_TEMPORARY" : "Y"
+  }, {
+    "TABLE_NAME" : "MGMT_DB_SIZE_GTT",
+    "IS_TEMPORARY" : "Y"
+  }, {
+    "TABLE_NAME" : "MGMT_HISTORY",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MGMT_HISTORY_SQL",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MGMT_LATEST",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MGMT_LATEST_SQL",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MGMT_RESPONSE_CONFIG",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MGMT_SNAPSHOT",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MGMT_SNAPSHOT_SQL",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MGMT_TEMPT_SQL",
+    "IS_TEMPORARY" : "Y"
+  } ],
+  "PACKAGES" : [ {
+    "PACKAGE_NAME" : "BSLN",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : "Y",
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : "N"
+  }, {
+    "PACKAGE_NAME" : "BSLN_INTERNAL",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : "Y",
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : "N"
+  }, {
+    "PACKAGE_NAME" : "MGMT_RESPONSE",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : "Y",
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : "N"
+  } ],
+  "DATABASE_TRIGGERS" : [ ],
+  "TYPES" : [ {
+    "TYPE_NAME" : "BSLN_METRIC_SET",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "COLLECTION",
+    "COLLECTION_DATA_TYPE_NAME" : "BSLN_METRIC_T",
+    "COLLECTION_DECL_TYPE_OWNER" : "DBSNMP",
+    "COLLECTION_DECL_TYPE_NAME" : "BSLN_METRIC_T",
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "BSLN_METRIC_T",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "OBJECT",
+    "COLLECTION_DATA_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_OWNER" : null,
+    "COLLECTION_DECL_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "BSLN_OBSERVATION_SET",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "COLLECTION",
+    "COLLECTION_DATA_TYPE_NAME" : "BSLN_OBSERVATION_T",
+    "COLLECTION_DECL_TYPE_OWNER" : "DBSNMP",
+    "COLLECTION_DECL_TYPE_NAME" : "BSLN_OBSERVATION_T",
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "BSLN_OBSERVATION_T",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "OBJECT",
+    "COLLECTION_DATA_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_OWNER" : null,
+    "COLLECTION_DECL_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "BSLN_STATISTICS_SET",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "COLLECTION",
+    "COLLECTION_DATA_TYPE_NAME" : "BSLN_STATISTICS_T",
+    "COLLECTION_DECL_TYPE_OWNER" : "DBSNMP",
+    "COLLECTION_DECL_TYPE_NAME" : "BSLN_STATISTICS_T",
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "BSLN_STATISTICS_T",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "OBJECT",
+    "COLLECTION_DATA_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_OWNER" : null,
+    "COLLECTION_DECL_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "BSLN_VARIANCE_SET",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "COLLECTION",
+    "COLLECTION_DATA_TYPE_NAME" : "BSLN_VARIANCE_T",
+    "COLLECTION_DECL_TYPE_OWNER" : "DBSNMP",
+    "COLLECTION_DECL_TYPE_NAME" : "BSLN_VARIANCE_T",
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "BSLN_VARIANCE_T",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "OBJECT",
+    "COLLECTION_DATA_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_OWNER" : null,
+    "COLLECTION_DECL_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  } ]
+}

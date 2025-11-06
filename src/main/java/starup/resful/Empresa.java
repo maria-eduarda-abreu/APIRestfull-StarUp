@@ -1,15 +1,15 @@
 package starup.resful;
 
-// IMPORTS QUE FALTAM
+
 import jakarta.persistence.*;
 import lombok.Data;
 
-@Entity // <-- Isso não deve mais estar vermelho
+@Entity
 @Table(name = "EMPRESAS")
-@Data // <-- Isso também
+@Data
 public class Empresa {
 
-    @Id // <-- E assim por diante
+    @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 

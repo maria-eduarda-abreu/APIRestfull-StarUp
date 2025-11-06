@@ -37,7 +37,6 @@ public class SecurityConfig {
 
     @Bean
     public PasswordEncoder passwordEncoder() {
-        // O mesmo encoder que usamos para salvar a senha "admin123" no V1.sql
         return new BCryptPasswordEncoder();
     }
 

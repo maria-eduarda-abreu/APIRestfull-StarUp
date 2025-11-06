@@ -1,0 +1,37 @@
+{
+  "name" : "APPQOSSYS",
+  "MATERIALIZED_VIEWS" : [ ],
+  "SEQUENCES" : [ ],
+  "VIEWS" : [ ],
+  "TABLES" : [ {
+    "TABLE_NAME" : "WLM_CLASSIFIER_PLAN",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "WLM_FEATURE_USAGE",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "WLM_METRICS_STREAM",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "WLM_MPA_STREAM",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "WLM_VIOLATION_STREAM",
+    "IS_TEMPORARY" : "N"
+  } ],
+  "PROCEDURES" : [ ],
+  "DIMENSIONS" : [ ],
+  "PACKAGES" : [ ],
+  "CLUSTERS" : [ ],
+  "FUNCTIONS" : [ ],
+  "DBLINKS" : [ ],
+  "SYNONYMS" : [ {
+    "SYNONYM_NAME" : "DBMS_WLM",
+    "OBJECT_OWNER" : "SYS",
+    "OBJECT_NAME" : "DBMS_WLM",
+    "OBJECT_TYPE" : "PACKAGE",
+    "IS_VALID" : "Y"
+  } ],
+  "TYPES" : [ ],
+  "DATABASE_TRIGGERS" : [ ]
+}

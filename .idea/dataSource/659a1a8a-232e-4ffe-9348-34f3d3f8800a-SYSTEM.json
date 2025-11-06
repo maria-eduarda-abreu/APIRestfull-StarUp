@@ -1,0 +1,1616 @@
+{
+  "name" : "SYSTEM",
+  "TABLES" : [ {
+    "TABLE_NAME" : "AQ$_INTERNET_AGENT_PRIVS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "AQ$_INTERNET_AGENTS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "AQ$_KEY_SHARD_MAP",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "AQ$_QUEUES",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "AQ$_QUEUE_TABLES",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "AQ$_SCHEDULES",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "flyway_schema_history",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "flyway_schema_history_v2",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "HELP",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_AGE_SPILL$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_ATTRCOL$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_ATTRIBUTE$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_CCOL$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRC_CONCOL_GG",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRC_CON_GG",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRC_DBNAME_UID_MAP",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_CDEF$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRC_GSBA",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRC_GSII",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRC_GTCS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRC_GTLO",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRC_INDCOL_GG",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRC_IND_GG",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_COL$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_COLTYPE$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_CON$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_CONTAINER$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRC_SEQ_GG",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRC_SHARD_TS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRC_TS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRC_TSPART",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRC_USER",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_DICTIONARY$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_DICTSTATE$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_DID$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_ENC$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_ERROR$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_FILTER$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRGGC_GTCS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRGGC_GTLO",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_GLOBAL$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_GT_TAB_INCLUDE$",
+    "IS_TEMPORARY" : "Y"
+  }, {
+    "TABLE_NAME" : "LOGMNR_GT_USER_INCLUDE$",
+    "IS_TEMPORARY" : "Y"
+  }, {
+    "TABLE_NAME" : "LOGMNR_GT_XID_INCLUDE$",
+    "IS_TEMPORARY" : "Y"
+  }, {
+    "TABLE_NAME" : "LOGMNR_ICOL$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_IDNSEQ$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_IND$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_INDCOMPART$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_INDPART$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_INDSUBPART$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_KOPM$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_LOB$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_LOBFRAG$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_LOG$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_LOGMNR_BUILDLOG",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_NTAB$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_OBJ$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_OPQTYPE$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_PARAMETER$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_PARTOBJ$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRP_CTAS_PART_MAP",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_PDB_INFO$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_PROCESSED_LOG$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_PROFILE_PLSQL_STATS$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_PROFILE_TABLE_STATS$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_PROPS$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_REFCON$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_RESTART_CKPT$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_RESTART_CKPT_TXINFO$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_SEED$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_SESSION$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_SESSION_ACTIONS$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_SESSION_EVOLVE$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_SHARD_TS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_SPILL$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_SUBCOLTYPE$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_TAB$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_TABCOMPART$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_TABPART$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_TABSUBPART$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNRT_MDDL$",
+    "IS_TEMPORARY" : "Y"
+  }, {
+    "TABLE_NAME" : "LOGMNR_TS$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_TYPE$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_UID$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGMNR_USER$",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGSTDBY$APPLY_MILESTONE",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGSTDBY$APPLY_PROGRESS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGSTDBY$EDS_TABLES",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGSTDBY$EVENTS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGSTDBY$FLASHBACK_SCN",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGSTDBY$HISTORY",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGSTDBY$PARAMETERS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGSTDBY$PLSQL",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGSTDBY$SCN",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGSTDBY$SKIP",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGSTDBY$SKIP_SUPPORT",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "LOGSTDBY$SKIP_TRANSACTION",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_AJG",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_BASETABLE",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_CLIQUE",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_ELIGIBLE",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_EXCEPTIONS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_FILTER",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_FILTERINSTANCE",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_FJG",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_GC",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_INFO",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_JOURNAL",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_LEVEL",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_LOG",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_OUTPUT",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_PARAMETERS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_PLAN",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_PRETTY",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_ROLLUP",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_SQLDEPEND",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_TEMP",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "MVIEW$_ADV_WORKLOAD",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "OL$",
+    "IS_TEMPORARY" : "Y"
+  }, {
+    "TABLE_NAME" : "OL$HINTS",
+    "IS_TEMPORARY" : "Y"
+  }, {
+    "TABLE_NAME" : "OL$NODES",
+    "IS_TEMPORARY" : "Y"
+  }, {
+    "TABLE_NAME" : "REDO_DB",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "REDO_LOG",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "REPL_SUPPORT_MATRIX",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "REPL_VALID_COMPAT",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "ROLLING$CONNECTIONS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "ROLLING$DATABASES",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "ROLLING$DIRECTIVES",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "ROLLING$EVENTS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "ROLLING$PARAMETERS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "ROLLING$PLAN",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "ROLLING$STATISTICS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "ROLLING$STATUS",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "SCHEDULER_JOB_ARGS_TBL",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "SCHEDULER_PROGRAM_ARGS_TBL",
+    "IS_TEMPORARY" : "N"
+  }, {
+    "TABLE_NAME" : "SQLPLUS_PRODUCT_PROFILE",
+    "IS_TEMPORARY" : "N"
+  } ],
+  "MATERIALIZED_VIEWS" : [ ],
+  "VIEWS" : [ {
+    "VIEW_NAME" : "MVIEW_EVALUATIONS",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  }, {
+    "VIEW_NAME" : "MVIEW_EXCEPTIONS",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  }, {
+    "VIEW_NAME" : "MVIEW_FILTER",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  }, {
+    "VIEW_NAME" : "MVIEW_FILTERINSTANCE",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  }, {
+    "VIEW_NAME" : "MVIEW_LOG",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  }, {
+    "VIEW_NAME" : "MVIEW_RECOMMENDATIONS",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  }, {
+    "VIEW_NAME" : "MVIEW_WORKLOAD",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  }, {
+    "VIEW_NAME" : "PRODUCT_PRIVS",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  }, {
+    "VIEW_NAME" : "SCHEDULER_JOB_ARGS",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  }, {
+    "VIEW_NAME" : "SCHEDULER_PROGRAM_ARGS",
+    "VIEW_TYPE_OWNER" : null,
+    "VIEW_TYPE" : null,
+    "IS_SYSTEM_VIEW" : "N"
+  } ],
+  "DATABASE_TRIGGERS" : [ ],
+  "SYNONYMS" : [ {
+    "SYNONYM_NAME" : "CATALOG",
+    "OBJECT_OWNER" : "SYS",
+    "OBJECT_NAME" : "CATALOG",
+    "OBJECT_TYPE" : "VIEW",
+    "IS_VALID" : "Y"
+  }, {
+    "SYNONYM_NAME" : "COL",
+    "OBJECT_OWNER" : "SYS",
+    "OBJECT_NAME" : "COL",
+    "OBJECT_TYPE" : "VIEW",
+    "IS_VALID" : "Y"
+  }, {
+    "SYNONYM_NAME" : "PRODUCT_USER_PROFILE",
+    "OBJECT_OWNER" : "SYSTEM",
+    "OBJECT_NAME" : "SQLPLUS_PRODUCT_PROFILE",
+    "OBJECT_TYPE" : "TABLE",
+    "IS_VALID" : "Y"
+  }, {
+    "SYNONYM_NAME" : "PUBLICSYN",
+    "OBJECT_OWNER" : "SYS",
+    "OBJECT_NAME" : "PUBLICSYN",
+    "OBJECT_TYPE" : "VIEW",
+    "IS_VALID" : "Y"
+  }, {
+    "SYNONYM_NAME" : "SYSCATALOG",
+    "OBJECT_OWNER" : "SYS",
+    "OBJECT_NAME" : "SYSCATALOG",
+    "OBJECT_TYPE" : "VIEW",
+    "IS_VALID" : "Y"
+  }, {
+    "SYNONYM_NAME" : "SYSFILES",
+    "OBJECT_OWNER" : "SYS",
+    "OBJECT_NAME" : "SYSFILES",
+    "OBJECT_TYPE" : "VIEW",
+    "IS_VALID" : "Y"
+  }, {
+    "SYNONYM_NAME" : "TAB",
+    "OBJECT_OWNER" : "SYS",
+    "OBJECT_NAME" : "TAB",
+    "OBJECT_TYPE" : "VIEW",
+    "IS_VALID" : "Y"
+  }, {
+    "SYNONYM_NAME" : "TABQUOTAS",
+    "OBJECT_OWNER" : "SYS",
+    "OBJECT_NAME" : "TABQUOTAS",
+    "OBJECT_TYPE" : "VIEW",
+    "IS_VALID" : "Y"
+  } ],
+  "FUNCTIONS" : [ {
+    "FUNCTION_NAME" : "LOGMNR$COL_GG_TABF_PUBLIC",
+    "IS_VALID" : "Y",
+    "IS_DEBUG" : "N",
+    "IS_DETERMINISTIC" : "Y",
+    "LANGUAGE" : "PSQL"
+  }, {
+    "FUNCTION_NAME" : "LOGMNR$GSBA_GG_TABF_PUBLIC",
+    "IS_VALID" : "Y",
+    "IS_DEBUG" : "N",
+    "IS_DETERMINISTIC" : "Y",
+    "LANGUAGE" : "PSQL"
+  }, {
+    "FUNCTION_NAME" : "LOGMNR$KEY_GG_TABF_PUBLIC",
+    "IS_VALID" : "Y",
+    "IS_DEBUG" : "N",
+    "IS_DETERMINISTIC" : "Y",
+    "LANGUAGE" : "PSQL"
+  }, {
+    "FUNCTION_NAME" : "LOGMNR$SEQ_GG_TABF_PUBLIC",
+    "IS_VALID" : "Y",
+    "IS_DEBUG" : "N",
+    "IS_DETERMINISTIC" : "Y",
+    "LANGUAGE" : "PSQL"
+  }, {
+    "FUNCTION_NAME" : "LOGMNR$TAB_GG_TABF_PUBLIC",
+    "IS_VALID" : "Y",
+    "IS_DEBUG" : "N",
+    "IS_DETERMINISTIC" : "Y",
+    "LANGUAGE" : "PSQL"
+  }, {
+    "FUNCTION_NAME" : "LOGMNR$USER_GG_TABF_PUBLIC",
+    "IS_VALID" : "Y",
+    "IS_DEBUG" : "N",
+    "IS_DETERMINISTIC" : "Y",
+    "LANGUAGE" : "PSQL"
+  } ],
+  "PACKAGES" : [ ],
+  "SEQUENCES" : [ {
+    "SEQUENCE_NAME" : "LOGMNR_DIDS$"
+  }, {
+    "SEQUENCE_NAME" : "LOGMNR_EVOLVE_SEQ$"
+  }, {
+    "SEQUENCE_NAME" : "LOGMNR_SEQ$"
+  }, {
+    "SEQUENCE_NAME" : "LOGMNR_UIDS$"
+  }, {
+    "SEQUENCE_NAME" : "MVIEW$_ADVSEQ_GENERIC"
+  }, {
+    "SEQUENCE_NAME" : "MVIEW$_ADVSEQ_ID"
+  }, {
+    "SEQUENCE_NAME" : "ROLLING_EVENT_SEQ$"
+  } ],
+  "TYPES" : [ {
+    "TYPE_NAME" : "LOGMNR$COL_GG_REC",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "OBJECT",
+    "COLLECTION_DATA_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_OWNER" : null,
+    "COLLECTION_DECL_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "LOGMNR$COL_GG_RECS",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "COLLECTION",
+    "COLLECTION_DATA_TYPE_NAME" : "LOGMNR$COL_GG_REC",
+    "COLLECTION_DECL_TYPE_OWNER" : "SYSTEM",
+    "COLLECTION_DECL_TYPE_NAME" : "LOGMNR$COL_GG_REC",
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "LOGMNR$GSBA_GG_REC",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "OBJECT",
+    "COLLECTION_DATA_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_OWNER" : null,
+    "COLLECTION_DECL_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "LOGMNR$GSBA_GG_RECS",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "COLLECTION",
+    "COLLECTION_DATA_TYPE_NAME" : "LOGMNR$GSBA_GG_REC",
+    "COLLECTION_DECL_TYPE_OWNER" : "SYSTEM",
+    "COLLECTION_DECL_TYPE_NAME" : "LOGMNR$GSBA_GG_REC",
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "LOGMNR$KEY_GG_REC",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "OBJECT",
+    "COLLECTION_DATA_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_OWNER" : null,
+    "COLLECTION_DECL_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "LOGMNR$KEY_GG_RECS",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "COLLECTION",
+    "COLLECTION_DATA_TYPE_NAME" : "LOGMNR$KEY_GG_REC",
+    "COLLECTION_DECL_TYPE_OWNER" : "SYSTEM",
+    "COLLECTION_DECL_TYPE_NAME" : "LOGMNR$KEY_GG_REC",
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "LOGMNR$SEQ_GG_REC",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "OBJECT",
+    "COLLECTION_DATA_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_OWNER" : null,
+    "COLLECTION_DECL_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "LOGMNR$SEQ_GG_RECS",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "COLLECTION",
+    "COLLECTION_DATA_TYPE_NAME" : "LOGMNR$SEQ_GG_REC",
+    "COLLECTION_DECL_TYPE_OWNER" : "SYSTEM",
+    "COLLECTION_DECL_TYPE_NAME" : "LOGMNR$SEQ_GG_REC",
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "LOGMNR$TAB_GG_REC",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "OBJECT",
+    "COLLECTION_DATA_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_OWNER" : null,
+    "COLLECTION_DECL_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "LOGMNR$TAB_GG_RECS",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "COLLECTION",
+    "COLLECTION_DATA_TYPE_NAME" : "LOGMNR$TAB_GG_REC",
+    "COLLECTION_DECL_TYPE_OWNER" : "SYSTEM",
+    "COLLECTION_DECL_TYPE_NAME" : "LOGMNR$TAB_GG_REC",
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "LOGMNR$USER_GG_REC",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "OBJECT",
+    "COLLECTION_DATA_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_OWNER" : null,
+    "COLLECTION_DECL_TYPE_NAME" : null,
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  }, {
+    "TYPE_NAME" : "LOGMNR$USER_GG_RECS",
+    "IS_SPEC_VALID" : "Y",
+    "IS_BODY_VALID" : null,
+    "IS_SPEC_DEBUG" : "N",
+    "IS_BODY_DEBUG" : null,
+    "SUPERTYPE_OWNER" : null,
+    "SUPERTYPE_NAME" : null,
+    "TYPECODE" : "COLLECTION",
+    "COLLECTION_DATA_TYPE_NAME" : "LOGMNR$USER_GG_REC",
+    "COLLECTION_DECL_TYPE_OWNER" : "SYSTEM",
+    "COLLECTION_DECL_TYPE_NAME" : "LOGMNR$USER_GG_REC",
+    "COLLECTION_DECL_TYPE_PROGRAM" : null,
+    "COLLECTION_DATA_LENGTH" : null,
+    "COLLECTION_DATA_PRECISION" : null,
+    "COLLECTION_DATA_SCALE" : null,
+    "COLLECTION_IS_SET" : "N"
+  } ],
+  "CLUSTERS" : [ ],
+  "DIMENSIONS" : [ ],
+  "PROCEDURES" : [ ],
+  "DBLINKS" : [ ],
+  "DATASET_INDEXES" : [ {
+    "INDEX_NAME" : "flyway_schema_history_v2_pk",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "flyway_schema_history_v2_s_idx",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  } ],
+  "ALL_INDEXES" : [ {
+    "INDEX_NAME" : "UNQ_PAIRS",
+    "TABLE_NAME" : "AQ$_INTERNET_AGENT_PRIVS",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "SYS_C002559",
+    "TABLE_NAME" : "AQ$_INTERNET_AGENTS",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "AQ$_KEY_SHARD_MAP_PK",
+    "TABLE_NAME" : "AQ$_KEY_SHARD_MAP",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "AQ$_QUEUES_CHECK",
+    "TABLE_NAME" : "AQ$_QUEUES",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "AQ$_QUEUES_PRIMARY",
+    "TABLE_NAME" : "AQ$_QUEUES",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "I1_QUEUES",
+    "TABLE_NAME" : "AQ$_QUEUES",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "SYS_IL0000008817C00012$$",
+    "TABLE_NAME" : "AQ$_QUEUES",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "AQ$_QUEUE_TABLES_PRIMARY",
+    "TABLE_NAME" : "AQ$_QUEUE_TABLES",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "I1_QUEUE_TABLES",
+    "TABLE_NAME" : "AQ$_QUEUE_TABLES",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "AQ$_SCHEDULES_CHECK",
+    "TABLE_NAME" : "AQ$_SCHEDULES",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "AQ$_SCHEDULES_PRIMARY",
+    "TABLE_NAME" : "AQ$_SCHEDULES",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "flyway_schema_history_pk",
+    "TABLE_NAME" : "flyway_schema_history",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "flyway_schema_history_s_idx",
+    "TABLE_NAME" : "flyway_schema_history",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "flyway_schema_history_v2_pk",
+    "TABLE_NAME" : "flyway_schema_history_v2",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "flyway_schema_history_v2_s_idx",
+    "TABLE_NAME" : "flyway_schema_history_v2",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "HELP_TOPIC_SEQ",
+    "TABLE_NAME" : "HELP",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_AGE_SPILL$_PK",
+    "TABLE_NAME" : "LOGMNR_AGE_SPILL$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "SYS_IL0000001476C00008$$",
+    "TABLE_NAME" : "LOGMNR_AGE_SPILL$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1ATTRCOL$",
+    "TABLE_NAME" : "LOGMNR_ATTRCOL$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1ATTRIBUTE$",
+    "TABLE_NAME" : "LOGMNR_ATTRIBUTE$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1CCOL$",
+    "TABLE_NAME" : "LOGMNR_CCOL$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_CONCOL_GG_PK",
+    "TABLE_NAME" : "LOGMNRC_CONCOL_GG",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_CON_GG_PK",
+    "TABLE_NAME" : "LOGMNRC_CON_GG",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_I1CONGG",
+    "TABLE_NAME" : "LOGMNRC_CON_GG",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_I2CONGG",
+    "TABLE_NAME" : "LOGMNRC_CON_GG",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_DBNAME_UID_MAP_PK",
+    "TABLE_NAME" : "LOGMNRC_DBNAME_UID_MAP",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1CDEF$",
+    "TABLE_NAME" : "LOGMNR_CDEF$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I2CDEF$",
+    "TABLE_NAME" : "LOGMNR_CDEF$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I3CDEF$",
+    "TABLE_NAME" : "LOGMNR_CDEF$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_GSBA_PK",
+    "TABLE_NAME" : "LOGMNRC_GSBA",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_GSII_PK",
+    "TABLE_NAME" : "LOGMNRC_GSII",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_GTCS_PK",
+    "TABLE_NAME" : "LOGMNRC_GTCS",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_I2GTCS",
+    "TABLE_NAME" : "LOGMNRC_GTCS",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_GTLO_PK",
+    "TABLE_NAME" : "LOGMNRC_GTLO",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_I2GTLO",
+    "TABLE_NAME" : "LOGMNRC_GTLO",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_I3GTLO",
+    "TABLE_NAME" : "LOGMNRC_GTLO",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_INDCOL_GG_PK",
+    "TABLE_NAME" : "LOGMNRC_INDCOL_GG",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_IND_GG_PK",
+    "TABLE_NAME" : "LOGMNRC_IND_GG",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_I1INDGG",
+    "TABLE_NAME" : "LOGMNRC_IND_GG",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_I2INDGG",
+    "TABLE_NAME" : "LOGMNRC_IND_GG",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1COL$",
+    "TABLE_NAME" : "LOGMNR_COL$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I2COL$",
+    "TABLE_NAME" : "LOGMNR_COL$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I3COL$",
+    "TABLE_NAME" : "LOGMNR_COL$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1COLTYPE$",
+    "TABLE_NAME" : "LOGMNR_COLTYPE$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1CON$",
+    "TABLE_NAME" : "LOGMNR_CON$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1CONTAINER$",
+    "TABLE_NAME" : "LOGMNR_CONTAINER$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_I2SEQGG",
+    "TABLE_NAME" : "LOGMNRC_SEQ_GG",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_SEQ_GG_PK",
+    "TABLE_NAME" : "LOGMNRC_SEQ_GG",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_I1SHARD_TS",
+    "TABLE_NAME" : "LOGMNRC_SHARD_TS",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_SHARD_TS_PK",
+    "TABLE_NAME" : "LOGMNRC_SHARD_TS",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_I1TS",
+    "TABLE_NAME" : "LOGMNRC_TS",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_TS_PK",
+    "TABLE_NAME" : "LOGMNRC_TS",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_I1TSPART",
+    "TABLE_NAME" : "LOGMNRC_TSPART",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_TSPART_PK",
+    "TABLE_NAME" : "LOGMNRC_TSPART",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_I1USER",
+    "TABLE_NAME" : "LOGMNRC_USER",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRC_USER_PK",
+    "TABLE_NAME" : "LOGMNRC_USER",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1DICTIONARY$",
+    "TABLE_NAME" : "LOGMNR_DICTIONARY$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_DID$_PK",
+    "TABLE_NAME" : "LOGMNR_DID$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1ENC$",
+    "TABLE_NAME" : "LOGMNR_ENC$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRGGC_GTCS_PK",
+    "TABLE_NAME" : "LOGMNRGGC_GTCS",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNRGGC_I2GTCS",
+    "TABLE_NAME" : "LOGMNRGGC_GTCS",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNRGGC_GTLO_PK",
+    "TABLE_NAME" : "LOGMNRGGC_GTLO",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNRGGC_I2GTLO",
+    "TABLE_NAME" : "LOGMNRGGC_GTLO",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNRGGC_I3GTLO",
+    "TABLE_NAME" : "LOGMNRGGC_GTLO",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1ICOL$",
+    "TABLE_NAME" : "LOGMNR_ICOL$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1IDNSEQ$",
+    "TABLE_NAME" : "LOGMNR_IDNSEQ$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I2IDNSEQ$",
+    "TABLE_NAME" : "LOGMNR_IDNSEQ$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1IND$",
+    "TABLE_NAME" : "LOGMNR_IND$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I2IND$",
+    "TABLE_NAME" : "LOGMNR_IND$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1INDCOMPART$",
+    "TABLE_NAME" : "LOGMNR_INDCOMPART$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1INDPART$",
+    "TABLE_NAME" : "LOGMNR_INDPART$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I2INDPART$",
+    "TABLE_NAME" : "LOGMNR_INDPART$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1INDSUBPART$",
+    "TABLE_NAME" : "LOGMNR_INDSUBPART$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1KOPM$",
+    "TABLE_NAME" : "LOGMNR_KOPM$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1LOB$",
+    "TABLE_NAME" : "LOGMNR_LOB$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1LOBFRAG$",
+    "TABLE_NAME" : "LOGMNR_LOBFRAG$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_LOG$_FIRST_CHANGE#",
+    "TABLE_NAME" : "LOGMNR_LOG$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_LOG$_FLAGS",
+    "TABLE_NAME" : "LOGMNR_LOG$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_LOG$_PK",
+    "TABLE_NAME" : "LOGMNR_LOG$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_LOG$_PURGE_IDX1",
+    "TABLE_NAME" : "LOGMNR_LOG$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_LOG$_PURGE_IDX2",
+    "TABLE_NAME" : "LOGMNR_LOG$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_LOG$_RECID",
+    "TABLE_NAME" : "LOGMNR_LOG$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1LOGMNR_BUILDLOG",
+    "TABLE_NAME" : "LOGMNR_LOGMNR_BUILDLOG",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1NTAB$",
+    "TABLE_NAME" : "LOGMNR_NTAB$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I2NTAB$",
+    "TABLE_NAME" : "LOGMNR_NTAB$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1OBJ$",
+    "TABLE_NAME" : "LOGMNR_OBJ$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I2OBJ$",
+    "TABLE_NAME" : "LOGMNR_OBJ$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I3OBJ$",
+    "TABLE_NAME" : "LOGMNR_OBJ$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1OPQTYPE$",
+    "TABLE_NAME" : "LOGMNR_OPQTYPE$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_PARAMETER_INDX",
+    "TABLE_NAME" : "LOGMNR_PARAMETER$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1PARTOBJ$",
+    "TABLE_NAME" : "LOGMNR_PARTOBJ$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRP_CTAS_PART_MAP_I",
+    "TABLE_NAME" : "LOGMNRP_CTAS_PART_MAP",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRP_CTAS_PART_MAP_PK",
+    "TABLE_NAME" : "LOGMNRP_CTAS_PART_MAP",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_PDB_INFO$_PK",
+    "TABLE_NAME" : "LOGMNR_PDB_INFO$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_PROCESSED_LOG$_PK",
+    "TABLE_NAME" : "LOGMNR_PROCESSED_LOG$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_PROFILE_PLSQL$_PK",
+    "TABLE_NAME" : "LOGMNR_PROFILE_PLSQL_STATS$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_PROFILE_TABLE$_PK",
+    "TABLE_NAME" : "LOGMNR_PROFILE_TABLE_STATS$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1PROPS$",
+    "TABLE_NAME" : "LOGMNR_PROPS$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1REFCON$",
+    "TABLE_NAME" : "LOGMNR_REFCON$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_RESTART_CKPT$_PK",
+    "TABLE_NAME" : "LOGMNR_RESTART_CKPT$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "SYS_IL0000001485C00009$$",
+    "TABLE_NAME" : "LOGMNR_RESTART_CKPT$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "SYS_IL0000001485C00012$$",
+    "TABLE_NAME" : "LOGMNR_RESTART_CKPT$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_RESTART_CKPT_TXINFO$_PK",
+    "TABLE_NAME" : "LOGMNR_RESTART_CKPT_TXINFO$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "SYS_IL0000001480C00011$$",
+    "TABLE_NAME" : "LOGMNR_RESTART_CKPT_TXINFO$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1SEED$",
+    "TABLE_NAME" : "LOGMNR_SEED$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I2SEED$",
+    "TABLE_NAME" : "LOGMNR_SEED$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_SESSION_PK",
+    "TABLE_NAME" : "LOGMNR_SESSION$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_SESSION_UK1",
+    "TABLE_NAME" : "LOGMNR_SESSION$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_SESSION_ACTION$_PK",
+    "TABLE_NAME" : "LOGMNR_SESSION_ACTIONS$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_SESSION_EVOLVE$_PK",
+    "TABLE_NAME" : "LOGMNR_SESSION_EVOLVE$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1SHARD_TS",
+    "TABLE_NAME" : "LOGMNR_SHARD_TS",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_SPILL$_PK",
+    "TABLE_NAME" : "LOGMNR_SPILL$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "SYS_IL0000001472C00010$$",
+    "TABLE_NAME" : "LOGMNR_SPILL$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1SUBCOLTYPE$",
+    "TABLE_NAME" : "LOGMNR_SUBCOLTYPE$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1TAB$",
+    "TABLE_NAME" : "LOGMNR_TAB$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I2TAB$",
+    "TABLE_NAME" : "LOGMNR_TAB$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1TABCOMPART$",
+    "TABLE_NAME" : "LOGMNR_TABCOMPART$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I2TABCOMPART$",
+    "TABLE_NAME" : "LOGMNR_TABCOMPART$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1TABPART$",
+    "TABLE_NAME" : "LOGMNR_TABPART$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I2TABPART$",
+    "TABLE_NAME" : "LOGMNR_TABPART$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1TABSUBPART$",
+    "TABLE_NAME" : "LOGMNR_TABSUBPART$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I2TABSUBPART$",
+    "TABLE_NAME" : "LOGMNR_TABSUBPART$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNRT_MDDL$_PK",
+    "TABLE_NAME" : "LOGMNRT_MDDL$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1TS$",
+    "TABLE_NAME" : "LOGMNR_TS$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1TYPE$",
+    "TABLE_NAME" : "LOGMNR_TYPE$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_UID$_PK",
+    "TABLE_NAME" : "LOGMNR_UID$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I1USER$",
+    "TABLE_NAME" : "LOGMNR_USER$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGMNR_I2USER$",
+    "TABLE_NAME" : "LOGMNR_USER$",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "N"
+  }, {
+    "INDEX_NAME" : "LOGSTDBY$EDS_TABLES_PKEY",
+    "TABLE_NAME" : "LOGSTDBY$EDS_TABLES",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGSTDBY$EVENTS_IND",
+    "TABLE_NAME" : "LOGSTDBY$EVENTS",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGSTDBY$EVENTS_IND_SCN",
+    "TABLE_NAME" : "LOGSTDBY$EVENTS",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGSTDBY$EVENTS_IND_XID",
+    "TABLE_NAME" : "LOGSTDBY$EVENTS",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "SYS_IL0000016978C00009$$",
+    "TABLE_NAME" : "LOGSTDBY$EVENTS",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "SYS_C005845",
+    "TABLE_NAME" : "LOGSTDBY$FLASHBACK_SCN",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "SYS_IL0000016990C00003$$",
+    "TABLE_NAME" : "LOGSTDBY$PLSQL",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGSTDBY$SKIP_IDX1",
+    "TABLE_NAME" : "LOGSTDBY$SKIP",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGSTDBY$SKIP_IDX2",
+    "TABLE_NAME" : "LOGSTDBY$SKIP",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "LOGSTDBY$SKIP_IND",
+    "TABLE_NAME" : "LOGSTDBY$SKIP_SUPPORT",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_AJG_PK",
+    "TABLE_NAME" : "MVIEW$_ADV_AJG",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_BASETABLE_IDX_01",
+    "TABLE_NAME" : "MVIEW$_ADV_BASETABLE",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_CLIQUE_PK",
+    "TABLE_NAME" : "MVIEW$_ADV_CLIQUE",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_ELIGIBLE_PK",
+    "TABLE_NAME" : "MVIEW$_ADV_ELIGIBLE",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_FILTER_PK",
+    "TABLE_NAME" : "MVIEW$_ADV_FILTER",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_FJG_PK",
+    "TABLE_NAME" : "MVIEW$_ADV_FJG",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_GC_PK",
+    "TABLE_NAME" : "MVIEW$_ADV_GC",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_INFO_PK",
+    "TABLE_NAME" : "MVIEW$_ADV_INFO",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_JOURNAL_PK",
+    "TABLE_NAME" : "MVIEW$_ADV_JOURNAL",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_LEVEL_PK",
+    "TABLE_NAME" : "MVIEW$_ADV_LEVEL",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_LOG_PK",
+    "TABLE_NAME" : "MVIEW$_ADV_LOG",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_OUTPUT_PK",
+    "TABLE_NAME" : "MVIEW$_ADV_OUTPUT",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_PARAMETERS_PK",
+    "TABLE_NAME" : "MVIEW$_ADV_PARAMETERS",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_PRETTY_IDX_01",
+    "TABLE_NAME" : "MVIEW$_ADV_PRETTY",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_ROLLUP_PK",
+    "TABLE_NAME" : "MVIEW$_ADV_ROLLUP",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_SQLDEPEND_IDX_01",
+    "TABLE_NAME" : "MVIEW$_ADV_SQLDEPEND",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_TEMP_IDX_01",
+    "TABLE_NAME" : "MVIEW$_ADV_TEMP",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_WORKLOAD_IDX_01",
+    "TABLE_NAME" : "MVIEW$_ADV_WORKLOAD",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "MVIEW$_ADV_WORKLOAD_PK",
+    "TABLE_NAME" : "MVIEW$_ADV_WORKLOAD",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "OL$NAME",
+    "TABLE_NAME" : "OL$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "OL$SIGNATURE",
+    "TABLE_NAME" : "OL$",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "OL$HNT_NUM",
+    "TABLE_NAME" : "OL$HINTS",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "SYS_IL0000009354C00021$$",
+    "TABLE_NAME" : "OL$HINTS",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "REDO_DB_IDX",
+    "TABLE_NAME" : "REDO_DB",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "REDO_LOG_IDX",
+    "TABLE_NAME" : "REDO_LOG",
+    "IS_UNIQUE" : "N",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "REPL_SUPPORT_MATRIX_PK",
+    "TABLE_NAME" : "REPL_SUPPORT_MATRIX",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "SYS_IL0000014508C00007$$",
+    "TABLE_NAME" : "SCHEDULER_JOB_ARGS_TBL",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  }, {
+    "INDEX_NAME" : "SYS_IL0000014505C00008$$",
+    "TABLE_NAME" : "SCHEDULER_PROGRAM_ARGS_TBL",
+    "IS_UNIQUE" : "Y",
+    "IS_VALID" : "Y"
+  } ]
+}

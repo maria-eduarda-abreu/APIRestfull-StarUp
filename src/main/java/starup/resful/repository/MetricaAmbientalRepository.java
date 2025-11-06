@@ -6,5 +6,5 @@ import starup.resful.MetricaAmbiental;
 
 @Repository
 public interface MetricaAmbientalRepository extends JpaRepository<MetricaAmbiental, Long> {
-    // Também fica vazio por enquanto.
+
 }

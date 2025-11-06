@@ -6,7 +6,7 @@ import starup.resful.MetricaSocial;
 
 @Repository
 public interface MetricaSocialRepository extends JpaRepository<MetricaSocial, Long> {
-    // Também fica vazio por enquanto.
+
 }
 
 

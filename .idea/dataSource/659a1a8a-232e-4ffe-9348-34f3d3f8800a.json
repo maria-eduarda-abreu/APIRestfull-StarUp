@@ -1,0 +1,1895 @@
+{
+  "name" : null,
+  "ROLES" : [ {
+    "ROLE_NAME" : "CONNECT"
+  }, {
+    "ROLE_NAME" : "RESOURCE"
+  }, {
+    "ROLE_NAME" : "DBA"
+  }, {
+    "ROLE_NAME" : "PDB_DBA"
+  }, {
+    "ROLE_NAME" : "AUDIT_ADMIN"
+  }, {
+    "ROLE_NAME" : "AUDIT_VIEWER"
+  }, {
+    "ROLE_NAME" : "SELECT_CATALOG_ROLE"
+  }, {
+    "ROLE_NAME" : "EXECUTE_CATALOG_ROLE"
+  }, {
+    "ROLE_NAME" : "CAPTURE_ADMIN"
+  }, {
+    "ROLE_NAME" : "EXP_FULL_DATABASE"
+  }, {
+    "ROLE_NAME" : "IMP_FULL_DATABASE"
+  }, {
+    "ROLE_NAME" : "AVTUNE_PKG_ROLE"
+  }, {
+    "ROLE_NAME" : "CDB_DBA"
+  }, {
+    "ROLE_NAME" : "APPLICATION_TRACE_VIEWER"
+  }, {
+    "ROLE_NAME" : "ACCHK_READ"
+  }, {
+    "ROLE_NAME" : "LOGSTDBY_ADMINISTRATOR"
+  }, {
+    "ROLE_NAME" : "DBFS_ROLE"
+  }, {
+    "ROLE_NAME" : "GSMUSER_ROLE"
+  }, {
+    "ROLE_NAME" : "GSMROOTUSER_ROLE"
+  }, {
+    "ROLE_NAME" : "AQ_ADMINISTRATOR_ROLE"
+  }, {
+    "ROLE_NAME" : "AQ_USER_ROLE"
+  }, {
+    "ROLE_NAME" : "DATAPUMP_EXP_FULL_DATABASE"
+  }, {
+    "ROLE_NAME" : "DATAPUMP_IMP_FULL_DATABASE"
+  }, {
+    "ROLE_NAME" : "ADM_PARALLEL_EXECUTE_TASK"
+  }, {
+    "ROLE_NAME" : "PROVISIONER"
+  }, {
+    "ROLE_NAME" : "XS_SESSION_ADMIN"
+  }, {
+    "ROLE_NAME" : "XS_NAMESPACE_ADMIN"
+  }, {
+    "ROLE_NAME" : "XS_CACHE_ADMIN"
+  }, {
+    "ROLE_NAME" : "XS_CONNECT"
+  }, {
+    "ROLE_NAME" : "HS_ADMIN_EXECUTE_ROLE"
+  }, {
+    "ROLE_NAME" : "GATHER_SYSTEM_STATISTICS"
+  }, {
+    "ROLE_NAME" : "OPTIMIZER_PROCESSING_RATE"
+  }, {
+    "ROLE_NAME" : "DBMS_MDX_INTERNAL"
+  }, {
+    "ROLE_NAME" : "BDSQL_ADMIN"
+  }, {
+    "ROLE_NAME" : "BDSQL_USER"
+  }, {
+    "ROLE_NAME" : "RECOVERY_CATALOG_OWNER"
+  }, {
+    "ROLE_NAME" : "RECOVERY_CATALOG_OWNER_VPD"
+  }, {
+    "ROLE_NAME" : "RECOVERY_CATALOG_USER"
+  }, {
+    "ROLE_NAME" : "EM_EXPRESS_BASIC"
+  }, {
+    "ROLE_NAME" : "EM_EXPRESS_ALL"
+  }, {
+    "ROLE_NAME" : "SYSUMF_ROLE"
+  }, {
+    "ROLE_NAME" : "MAINTPLAN_APP"
+  }, {
+    "ROLE_NAME" : "SCHEDULER_ADMIN"
+  }, {
+    "ROLE_NAME" : "PPLB_ROLE"
+  }, {
+    "ROLE_NAME" : "HS_ADMIN_SELECT_ROLE"
+  }, {
+    "ROLE_NAME" : "SODA_APP"
+  }, {
+    "ROLE_NAME" : "HS_ADMIN_ROLE"
+  }, {
+    "ROLE_NAME" : "GLOBAL_AQ_USER_ROLE"
+  }, {
+    "ROLE_NAME" : "OEM_ADVISOR"
+  }, {
+    "ROLE_NAME" : "OEM_MONITOR"
+  }, {
+    "ROLE_NAME" : "GSMADMIN_ROLE"
+  }, {
+    "ROLE_NAME" : "GSM_POOLADMIN_ROLE"
+  }, {
+    "ROLE_NAME" : "GDS_CATALOG_SELECT"
+  }, {
+    "ROLE_NAME" : "GGSYS_ROLE"
+  }, {
+    "ROLE_NAME" : "XDBADMIN"
+  }, {
+    "ROLE_NAME" : "XDB_SET_INVOKER"
+  }, {
+    "ROLE_NAME" : "AUTHENTICATEDUSER"
+  }, {
+    "ROLE_NAME" : "XDB_WEBSERVICES"
+  }, {
+    "ROLE_NAME" : "XDB_WEBSERVICES_WITH_PUBLIC"
+  }, {
+    "ROLE_NAME" : "XDB_WEBSERVICES_OVER_HTTP"
+  }, {
+    "ROLE_NAME" : "DATAPATCH_ROLE"
+  }, {
+    "ROLE_NAME" : "OLAP_XS_ADMIN"
+  }, {
+    "ROLE_NAME" : "DV_SECANALYST"
+  }, {
+    "ROLE_NAME" : "LBAC_DBA"
+  }, {
+    "ROLE_NAME" : "DV_MONITOR"
+  }, {
+    "ROLE_NAME" : "DV_ADMIN"
+  }, {
+    "ROLE_NAME" : "DV_OWNER"
+  }, {
+    "ROLE_NAME" : "DV_ACCTMGR"
+  }, {
+    "ROLE_NAME" : "DV_PATCH_ADMIN"
+  }, {
+    "ROLE_NAME" : "DV_STREAMS_ADMIN"
+  }, {
+    "ROLE_NAME" : "DV_GOLDENGATE_ADMIN"
+  }, {
+    "ROLE_NAME" : "DV_XSTREAM_ADMIN"
+  }, {
+    "ROLE_NAME" : "DV_GOLDENGATE_REDO_ACCESS"
+  }, {
+    "ROLE_NAME" : "DV_AUDIT_CLEANUP"
+  }, {
+    "ROLE_NAME" : "DV_DATAPUMP_NETWORK_LINK"
+  }, {
+    "ROLE_NAME" : "DV_POLICY_OWNER"
+  } ],
+  "SCHEMAS" : [ {
+    "SCHEMA_NAME" : "SYS",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "Y",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "SYSTEM",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "Y",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "XS$NULL",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "LBACSYS",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "OUTLN",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "DBSNMP",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "APPQOSSYS",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "DBSFWUSER",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "GGSYS",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "ANONYMOUS",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "DVSYS",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "DVF",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "AUDSYS",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "GSMADMIN_INTERNAL",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "XDB",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "GSMCATUSER",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "SYSBACKUP",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "REMOTE_SCHEDULER_AGENT",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "PDBADMIN",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "GSMUSER",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "SYSRAC",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "OPS$ORACLE",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "DIP",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "SYSKM",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "DGPDB_INT",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "ORACLE_OCM",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "SYS$UMF",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "SYSDG",
+    "IS_PUBLIC" : "N",
+    "IS_SYSTEM" : "N",
+    "IS_EMPTY" : "N"
+  }, {
+    "SCHEMA_NAME" : "PUBLIC",
+    "IS_PUBLIC" : "Y",
+    "IS_SYSTEM" : "Y",
+    "IS_EMPTY" : "N"
+  } ],
+  "USERS" : [ {
+    "USER_NAME" : "SYS",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "N"
+  }, {
+    "USER_NAME" : "SYSTEM",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "N"
+  }, {
+    "USER_NAME" : "XS$NULL",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "LBACSYS",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "OUTLN",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "DBSNMP",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "APPQOSSYS",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "DBSFWUSER",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "GGSYS",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "ANONYMOUS",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "DVSYS",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "DVF",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "AUDSYS",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "GSMADMIN_INTERNAL",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "XDB",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "GSMCATUSER",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "SYSBACKUP",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "REMOTE_SCHEDULER_AGENT",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "PDBADMIN",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "N"
+  }, {
+    "USER_NAME" : "GSMUSER",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "SYSRAC",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "N"
+  }, {
+    "USER_NAME" : "OPS$ORACLE",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "N"
+  }, {
+    "USER_NAME" : "DIP",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "SYSKM",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "DGPDB_INT",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "ORACLE_OCM",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "SYS$UMF",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  }, {
+    "USER_NAME" : "SYSDG",
+    "IS_EXPIRED" : "N",
+    "IS_LOCKED" : "Y"
+  } ],
+  "SYSTEM_PRIVILEGES" : [ {
+    "PRIVILEGE_NAME" : "CREATE PLUGGABLE DATABASE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE SESSION"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY ANALYTIC VIEW"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY HIERARCHY"
+  }, {
+    "PRIVILEGE_NAME" : "LOGMINING"
+  }, {
+    "PRIVILEGE_NAME" : "DROP LOCKDOWN PROFILE"
+  }, {
+    "PRIVILEGE_NAME" : "INHERIT ANY PRIVILEGES"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY MEASURE FOLDER"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY CUBE"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY ASSEMBLY"
+  }, {
+    "PRIVILEGE_NAME" : "MANAGE ANY FILE GROUP"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY SQL PROFILE"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY RULE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE RULE"
+  }, {
+    "PRIVILEGE_NAME" : "EXECUTE ANY RULE SET"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY RULE SET"
+  }, {
+    "PRIVILEGE_NAME" : "DEBUG CONNECT SESSION"
+  }, {
+    "PRIVILEGE_NAME" : "ON COMMIT REFRESH"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE OPERATOR"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY VIEW"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE VIEW"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE PUBLIC SYNONYM"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY CLUSTER"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER USER"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE SEQUENCE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY HIERARCHY"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY ATTRIBUTE DIMENSION"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY ATTRIBUTE DIMENSION"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ATTRIBUTE DIMENSION"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY MEASURE FOLDER"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY CREDENTIAL"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE CREDENTIAL"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE LOCKDOWN PROFILE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY SQL TRANSLATION PROFILE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE SQL TRANSLATION PROFILE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE CUBE BUILD PROCESS"
+  }, {
+    "PRIVILEGE_NAME" : "SELECT ANY CUBE"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY CUBE DIMENSION"
+  }, {
+    "PRIVILEGE_NAME" : "SELECT ANY MINING MODEL"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY MINING MODEL"
+  }, {
+    "PRIVILEGE_NAME" : "SELECT ANY TRANSACTION"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY OUTLINE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY CONTEXT"
+  }, {
+    "PRIVILEGE_NAME" : "UNDER ANY VIEW"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY MATERIALIZED VIEW"
+  }, {
+    "PRIVILEGE_NAME" : "DROP PROFILE"
+  }, {
+    "PRIVILEGE_NAME" : "SELECT ANY SEQUENCE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY SYNONYM"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY CLUSTER"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ROLLBACK SEGMENT"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER TABLESPACE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE TABLESPACE"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER SESSION"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE TABLE"
+  }, {
+    "PRIVILEGE_NAME" : "DROP TABLESPACE"
+  }, {
+    "PRIVILEGE_NAME" : "ADMINISTER KEY MANAGEMENT"
+  }, {
+    "PRIVILEGE_NAME" : "READ ANY FILE GROUP"
+  }, {
+    "PRIVILEGE_NAME" : "ADMINISTER SQL MANAGEMENT OBJECT"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY SQL PROFILE"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER PROFILE"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY PROCEDURE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY SEQUENCE"
+  }, {
+    "PRIVILEGE_NAME" : "INSERT ANY TABLE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY TABLE"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER DATABASE LINK"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE EXTERNAL JOB"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE JOB"
+  }, {
+    "PRIVILEGE_NAME" : "MANAGE SCHEDULER"
+  }, {
+    "PRIVILEGE_NAME" : "SELECT ANY DICTIONARY"
+  }, {
+    "PRIVILEGE_NAME" : "SELECT ANY CUBE BUILD PROCESS"
+  }, {
+    "PRIVILEGE_NAME" : "FLASHBACK ARCHIVE ADMINISTER"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY CUBE BUILD PROCESS"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY MEASURE FOLDER"
+  }, {
+    "PRIVILEGE_NAME" : "SELECT ANY CUBE DIMENSION"
+  }, {
+    "PRIVILEGE_NAME" : "EXECUTE ASSEMBLY"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY EDITION"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY RULE"
+  }, {
+    "PRIVILEGE_NAME" : "FLASHBACK ANY TABLE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY INDEXTYPE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY OPERATOR"
+  }, {
+    "PRIVILEGE_NAME" : "EXECUTE ANY TYPE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE PROFILE"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY TRIGGER"
+  }, {
+    "PRIVILEGE_NAME" : "DROP PUBLIC DATABASE LINK"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY VIEW"
+  }, {
+    "PRIVILEGE_NAME" : "DROP PUBLIC SYNONYM"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY SYNONYM"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY INDEX"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE CLUSTER"
+  }, {
+    "PRIVILEGE_NAME" : "DROP USER"
+  }, {
+    "PRIVILEGE_NAME" : "UNLIMITED TABLESPACE"
+  }, {
+    "PRIVILEGE_NAME" : "DROP LOGICAL PARTITION TRACKING"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY CUBE BUILD PROCESS"
+  }, {
+    "PRIVILEGE_NAME" : "SELECT ANY MEASURE FOLDER"
+  }, {
+    "PRIVILEGE_NAME" : "UPDATE ANY CUBE BUILD PROCESS"
+  }, {
+    "PRIVILEGE_NAME" : "DELETE ANY MEASURE FOLDER"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE MEASURE FOLDER"
+  }, {
+    "PRIVILEGE_NAME" : "DELETE ANY CUBE DIMENSION"
+  }, {
+    "PRIVILEGE_NAME" : "ADMINISTER ANY SQL TUNING SET"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY JOB"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY RULE SET"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE RULE SET"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY EVALUATION CONTEXT"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY EVALUATION CONTEXT"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE EVALUATION CONTEXT"
+  }, {
+    "PRIVILEGE_NAME" : "DEBUG CONNECT ANY"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY CONTEXT"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE LIBRARY"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY MATERIALIZED VIEW"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY TRIGGER"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE TRIGGER"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE PROCEDURE"
+  }, {
+    "PRIVILEGE_NAME" : "FORCE TRANSACTION"
+  }, {
+    "PRIVILEGE_NAME" : "UPDATE ANY TABLE"
+  }, {
+    "PRIVILEGE_NAME" : "LOCK ANY TABLE"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY TABLE"
+  }, {
+    "PRIVILEGE_NAME" : "RESTRICTED SESSION"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER SYSTEM"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER DATABASE"
+  }, {
+    "PRIVILEGE_NAME" : "MANAGE ANY QUEUE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY LIBRARY"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY TYPE"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY DIRECTORY"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE DATABASE LINK"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ROLLBACK SEGMENT"
+  }, {
+    "PRIVILEGE_NAME" : "AUDIT SYSTEM"
+  }, {
+    "PRIVILEGE_NAME" : "SET CONTAINER"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE PUBLIC DATABASE LINK"
+  }, {
+    "PRIVILEGE_NAME" : "GRANT ANY ROLE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ROLE"
+  }, {
+    "PRIVILEGE_NAME" : "ADMINISTER SQL TUNING SET"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY INDEX"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANALYTIC VIEW"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY ATTRIBUTE DIMENSION"
+  }, {
+    "PRIVILEGE_NAME" : "EM EXPRESS CONNECT"
+  }, {
+    "PRIVILEGE_NAME" : "UPDATE ANY CUBE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE CUBE DIMENSION"
+  }, {
+    "PRIVILEGE_NAME" : "CHANGE NOTIFICATION"
+  }, {
+    "PRIVILEGE_NAME" : "IMPORT FULL DATABASE"
+  }, {
+    "PRIVILEGE_NAME" : "RESUMABLE"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY OUTLINE"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY DIMENSION"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY DIMENSION"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE INDEXTYPE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY DIRECTORY"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE MATERIALIZED VIEW"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY ROLE"
+  }, {
+    "PRIVILEGE_NAME" : "DELETE ANY TABLE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE LOGICAL PARTITION TRACKING"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY ANALYTIC VIEW"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE HIERARCHY"
+  }, {
+    "PRIVILEGE_NAME" : "USE ANY JOB RESOURCE"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY SQL TRANSLATION PROFILE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE CUBE"
+  }, {
+    "PRIVILEGE_NAME" : "ANALYZE ANY DICTIONARY"
+  }, {
+    "PRIVILEGE_NAME" : "EXECUTE ANY EVALUATION CONTEXT"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY EVALUATION CONTEXT"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE DIMENSION"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY OPERATOR"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY LIBRARY"
+  }, {
+    "PRIVILEGE_NAME" : "UNDER ANY TYPE"
+  }, {
+    "PRIVILEGE_NAME" : "GRANT ANY PRIVILEGE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY INDEX"
+  }, {
+    "PRIVILEGE_NAME" : "SELECT ANY TABLE"
+  }, {
+    "PRIVILEGE_NAME" : "ENABLE DIAGNOSTICS"
+  }, {
+    "PRIVILEGE_NAME" : "ADMINISTER RESOURCE MANAGER"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY TYPE"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER RESOURCE COST"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY SEQUENCE"
+  }, {
+    "PRIVILEGE_NAME" : "COMMENT ANY TABLE"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY TABLE"
+  }, {
+    "PRIVILEGE_NAME" : "AUDIT ANY"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE SYNONYM"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY ROLE"
+  }, {
+    "PRIVILEGE_NAME" : "EXECUTE ANY PROGRAM"
+  }, {
+    "PRIVILEGE_NAME" : "ADMINISTER DATABASE TRIGGER"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY ANALYTIC VIEW"
+  }, {
+    "PRIVILEGE_NAME" : "EXECUTE DYNAMIC MLE"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER LOCKDOWN PROFILE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY ASSEMBLY"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ASSEMBLY"
+  }, {
+    "PRIVILEGE_NAME" : "MANAGE FILE GROUP"
+  }, {
+    "PRIVILEGE_NAME" : "EXECUTE ANY RULE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY RULE"
+  }, {
+    "PRIVILEGE_NAME" : "EXPORT FULL DATABASE"
+  }, {
+    "PRIVILEGE_NAME" : "GRANT ANY OBJECT PRIVILEGE"
+  }, {
+    "PRIVILEGE_NAME" : "GLOBAL QUERY REWRITE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE TYPE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY TRIGGER"
+  }, {
+    "PRIVILEGE_NAME" : "MANAGE TABLESPACE"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY HIERARCHY"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY CUBE BUILD PROCESS"
+  }, {
+    "PRIVILEGE_NAME" : "INSERT ANY MEASURE FOLDER"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY CUBE"
+  }, {
+    "PRIVILEGE_NAME" : "EXECUTE ANY ASSEMBLY"
+  }, {
+    "PRIVILEGE_NAME" : "EXECUTE ANY CLASS"
+  }, {
+    "PRIVILEGE_NAME" : "MERGE ANY VIEW"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY OUTLINE"
+  }, {
+    "PRIVILEGE_NAME" : "QUERY REWRITE"
+  }, {
+    "PRIVILEGE_NAME" : "FORCE ANY TRANSACTION"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY CLUSTER"
+  }, {
+    "PRIVILEGE_NAME" : "BACKUP ANY TABLE"
+  }, {
+    "PRIVILEGE_NAME" : "ANALYZE ANY"
+  }, {
+    "PRIVILEGE_NAME" : "EXECUTE ANY PROCEDURE"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY OPERATOR"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY LIBRARY"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE USER"
+  }, {
+    "PRIVILEGE_NAME" : "USE ANY SQL TRANSLATION PROFILE"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY CUBE"
+  }, {
+    "PRIVILEGE_NAME" : "UNDER ANY TABLE"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY INDEXTYPE"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY PROCEDURE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY PROCEDURE"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY SQL TRANSLATION PROFILE"
+  }, {
+    "PRIVILEGE_NAME" : "INSERT ANY CUBE DIMENSION"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY ASSEMBLY"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY EDITION"
+  }, {
+    "PRIVILEGE_NAME" : "DEBUG ANY PROCEDURE"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY MATERIALIZED VIEW"
+  }, {
+    "PRIVILEGE_NAME" : "REDEFINE ANY TABLE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ROLLBACK SEGMENT"
+  }, {
+    "PRIVILEGE_NAME" : "DEQUEUE ANY QUEUE"
+  }, {
+    "PRIVILEGE_NAME" : "ENQUEUE ANY QUEUE"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY MINING MODEL"
+  }, {
+    "PRIVILEGE_NAME" : "EXECUTE ANY INDEXTYPE"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY MINING MODEL"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE MINING MODEL"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY RULE SET"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY DIMENSION"
+  }, {
+    "PRIVILEGE_NAME" : "EXECUTE ANY OPERATOR"
+  }, {
+    "PRIVILEGE_NAME" : "BECOME USER"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY INDEXTYPE"
+  }, {
+    "PRIVILEGE_NAME" : "EXEMPT ACCESS POLICY"
+  }, {
+    "PRIVILEGE_NAME" : "ADVISOR"
+  }, {
+    "PRIVILEGE_NAME" : "READ ANY TABLE"
+  }, {
+    "PRIVILEGE_NAME" : "UPDATE ANY CUBE DIMENSION"
+  }, {
+    "PRIVILEGE_NAME" : "CREATE ANY CUBE DIMENSION"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY CUBE DIMENSION"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY EDITION"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY SQL PROFILE"
+  }, {
+    "PRIVILEGE_NAME" : "EXECUTE ANY LIBRARY"
+  }, {
+    "PRIVILEGE_NAME" : "ALTER ANY SEQUENCE"
+  }, {
+    "PRIVILEGE_NAME" : "COMMENT ANY MINING MODEL"
+  }, {
+    "PRIVILEGE_NAME" : "DROP ANY TYPE"
+  }, {
+    "PRIVILEGE_NAME" : "EXEMPT REDACTION POLICY"
+  } ],
+  "CHARSETS" : [ {
+    "CHARSET_NAME" : "US7ASCII",
+    "DISPLAY_NAME" : "US-ASCII",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8DEC",
+    "DISPLAY_NAME" : "DEC-MCS",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8HP",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "US8PC437",
+    "DISPLAY_NAME" : "CP437",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8EBCDIC37",
+    "DISPLAY_NAME" : "CP037",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8EBCDIC500",
+    "DISPLAY_NAME" : "CP500",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8EBCDIC1140",
+    "DISPLAY_NAME" : "CP01140",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8EBCDIC285",
+    "DISPLAY_NAME" : "CP285",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8EBCDIC1146",
+    "DISPLAY_NAME" : "CP01146",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8PC850",
+    "DISPLAY_NAME" : "CP850",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "D7DEC",
+    "DISPLAY_NAME" : "DIN_66003",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "F7DEC",
+    "DISPLAY_NAME" : "NF_Z_62-010_(1973)",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "S7DEC",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "E7DEC",
+    "DISPLAY_NAME" : "ES",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "SF7ASCII",
+    "DISPLAY_NAME" : "SEN_850200_B",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "NDK7DEC",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "I7DEC",
+    "DISPLAY_NAME" : "IT",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "NL7DEC",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CH7DEC",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "YUG7ASCII",
+    "DISPLAY_NAME" : "JUS_I.B1.002",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "SF7DEC",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "TR7DEC",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "IW7IS960",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "IN8ISCII",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8EBCDIC1148",
+    "DISPLAY_NAME" : "CP01148",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8PC858",
+    "DISPLAY_NAME" : "CP00858",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8ISO8859P1",
+    "DISPLAY_NAME" : "ISO-8859-1",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EE8ISO8859P2",
+    "DISPLAY_NAME" : "ISO-8859-2",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "SE8ISO8859P3",
+    "DISPLAY_NAME" : "ISO-8859-3",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "NEE8ISO8859P4",
+    "DISPLAY_NAME" : "ISO-8859-4",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CL8ISO8859P5",
+    "DISPLAY_NAME" : "ISO-8859-5",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8ISO8859P6",
+    "DISPLAY_NAME" : "ISO-8859-6",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EL8ISO8859P7",
+    "DISPLAY_NAME" : "ISO-8859-7",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "IW8ISO8859P8",
+    "DISPLAY_NAME" : "ISO-8859-8-I",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8ISO8859P9",
+    "DISPLAY_NAME" : "ISO-8859-9",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "NE8ISO8859P10",
+    "DISPLAY_NAME" : "ISO-8859-10",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "TH8TISASCII",
+    "DISPLAY_NAME" : "TIS-620",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "TH8TISEBCDIC",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "BN8BSCII",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "VN8VN3",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "VN8MSWIN1258",
+    "DISPLAY_NAME" : "WINDOWS-1258",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8ISO8859P15",
+    "DISPLAY_NAME" : "ISO-8859-15",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "BLT8ISO8859P13",
+    "DISPLAY_NAME" : "ISO-8859-13",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CEL8ISO8859P14",
+    "DISPLAY_NAME" : "ISO-8859-14",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CL8ISOIR111",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8NEXTSTEP",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CL8KOI8U",
+    "DISPLAY_NAME" : "KOI8-U",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AZ8ISO8859P9E",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8ASMO708PLUS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "AR8EBCDICX",
+    "DISPLAY_NAME" : "CP420",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8XBASIC",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "EL8DEC",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "TR8DEC",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8EBCDIC37C",
+    "DISPLAY_NAME" : "CP037",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8EBCDIC500C",
+    "DISPLAY_NAME" : "CP500",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "IW8EBCDIC424",
+    "DISPLAY_NAME" : "CP424",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "TR8EBCDIC1026",
+    "DISPLAY_NAME" : "CP1026",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8EBCDIC871",
+    "DISPLAY_NAME" : "CP871",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8EBCDIC284",
+    "DISPLAY_NAME" : "CP284",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8EBCDIC1047",
+    "DISPLAY_NAME" : "IBM1047",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8EBCDIC1140C",
+    "DISPLAY_NAME" : "CP01140",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8EBCDIC1145",
+    "DISPLAY_NAME" : "CP01145",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8EBCDIC1148C",
+    "DISPLAY_NAME" : "CP01148",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8EBCDIC1047E",
+    "DISPLAY_NAME" : "IBM1047",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8EBCDIC924",
+    "DISPLAY_NAME" : "CP00924",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EEC8EUROASCI",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EEC8EUROPA3",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "LA8PASSPORT",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "BG8PC437S",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EE8PC852",
+    "DISPLAY_NAME" : "CP852",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "RU8PC866",
+    "DISPLAY_NAME" : "CP866",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "RU8BESTA",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "IW8PC1507",
+    "DISPLAY_NAME" : "CP862",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "RU8PC855",
+    "DISPLAY_NAME" : "CP855",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "TR8PC857",
+    "DISPLAY_NAME" : "CP857",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CL8MACCYRILLIC",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CL8MACCYRILLICS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8PC860",
+    "DISPLAY_NAME" : "CP860",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "IS8PC861",
+    "DISPLAY_NAME" : "CP861",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EE8MACCES",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EE8MACCROATIANS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "TR8MACTURKISHS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "IS8MACICELANDICS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EL8MACGREEKS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "IW8MACHEBREWS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EE8MSWIN1250",
+    "DISPLAY_NAME" : "WINDOWS-1250",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CL8MSWIN1251",
+    "DISPLAY_NAME" : "WINDOWS-1251",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "ET8MSWIN923",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "BG8MSWIN",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EL8MSWIN1253",
+    "DISPLAY_NAME" : "WINDOWS-1253",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "IW8MSWIN1255",
+    "DISPLAY_NAME" : "WINDOWS-1255",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "LT8MSWIN921",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "TR8MSWIN1254",
+    "DISPLAY_NAME" : "WINDOWS-1254",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8MSWIN1252",
+    "DISPLAY_NAME" : "WINDOWS-1252",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "BLT8MSWIN1257",
+    "DISPLAY_NAME" : "WINDOWS-1257",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "D8EBCDIC273",
+    "DISPLAY_NAME" : "CP273",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "I8EBCDIC280",
+    "DISPLAY_NAME" : "CP280",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "DK8EBCDIC277",
+    "DISPLAY_NAME" : "IBM277",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "S8EBCDIC278",
+    "DISPLAY_NAME" : "CP278",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EE8EBCDIC870",
+    "DISPLAY_NAME" : "CP870",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CL8EBCDIC1025",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "F8EBCDIC297",
+    "DISPLAY_NAME" : "CP297",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "IW8EBCDIC1086",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CL8EBCDIC1025X",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "D8EBCDIC1141",
+    "DISPLAY_NAME" : "CP01141",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "N8PC865",
+    "DISPLAY_NAME" : "CP865",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "BLT8CP921",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "LV8PC1117",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "LV8PC8LR",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "BLT8EBCDIC1112",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "LV8RST104090",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CL8KOI8R",
+    "DISPLAY_NAME" : "KOI8-R",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "BLT8PC775",
+    "DISPLAY_NAME" : "CP775",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "DK8EBCDIC1142",
+    "DISPLAY_NAME" : "CP01142",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "S8EBCDIC1143",
+    "DISPLAY_NAME" : "CP01143",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "I8EBCDIC1144",
+    "DISPLAY_NAME" : "CP01144",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "F7SIEMENS9780X",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "E7SIEMENS9780X",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "S7SIEMENS9780X",
+    "DISPLAY_NAME" : "SEN_850200_C",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "DK7SIEMENS9780X",
+    "DISPLAY_NAME" : "NS_4551-1",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "N7SIEMENS9780X",
+    "DISPLAY_NAME" : "NS_4551-1",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "I7SIEMENS9780X",
+    "DISPLAY_NAME" : "IT",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "D7SIEMENS9780X",
+    "DISPLAY_NAME" : "DIN_66003",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "F8EBCDIC1147",
+    "DISPLAY_NAME" : "CP01147",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8GCOS7",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EL8GCOS7",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "US8BS2000",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "D8BS2000",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "F8BS2000",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "E8BS2000",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "DK8BS2000",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "S8BS2000",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8BS2000E",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8BS2000",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EE8BS2000",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CE8BS2000",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CL8BS2000",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8BS2000L5",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8DG",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8NCR4970",
+    "DISPLAY_NAME" : "DEC-MCS",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8ROMAN8",
+    "DISPLAY_NAME" : "HP-ROMAN8",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EE8MACCE",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EE8MACCROATIAN",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "TR8MACTURKISH",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "IS8MACICELANDIC",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EL8MACGREEK",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "IW8MACHEBREW",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "US8ICL",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8ICL",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8ISOICLUK",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EE8EBCDIC870C",
+    "DISPLAY_NAME" : "CP870",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EL8EBCDIC875S",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "TR8EBCDIC1026S",
+    "DISPLAY_NAME" : "CP1026",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "BLT8EBCDIC1112S",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "IW8EBCDIC424S",
+    "DISPLAY_NAME" : "CP424",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EE8EBCDIC870S",
+    "DISPLAY_NAME" : "CP870",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CL8EBCDIC1025S",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "TH8TISEBCDICS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8EBCDIC420S",
+    "DISPLAY_NAME" : "CP420",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CL8EBCDIC1025C",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CL8EBCDIC1025R",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EL8EBCDIC875R",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CL8EBCDIC1158",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CL8EBCDIC1158R",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EL8EBCDIC423R",
+    "DISPLAY_NAME" : "CP423",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8MACROMAN8",
+    "DISPLAY_NAME" : "MACINTOSH",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "WE8MACROMAN8S",
+    "DISPLAY_NAME" : "MACINTOSH",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "TH8MACTHAI",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "TH8MACTHAIS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "HU8CWI2",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EL8PC437S",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EL8EBCDIC875",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EL8PC737",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "LT8PC772",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "LT8PC774",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EL8PC869",
+    "DISPLAY_NAME" : "CP869",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "EL8PC851",
+    "DISPLAY_NAME" : "CP851",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "CDN8PC863",
+    "DISPLAY_NAME" : "CP863",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "HU8ABMOD",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8ASMO8X",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8NAFITHA711T",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "AR8SAKHR707T",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "AR8MUSSAD768T",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "AR8ADOS710T",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "AR8ADOS720T",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "AR8APTEC715T",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "AR8NAFITHA721T",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "AR8HPARABIC8T",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "AR8NAFITHA711",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8SAKHR707",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8MUSSAD768",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8ADOS710",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8ADOS720",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8APTEC715",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8MSWIN1256",
+    "DISPLAY_NAME" : "WINDOWS-1256",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8NAFITHA721",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8SAKHR706",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8ARABICMAC",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8ARABICMACS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AR8ARABICMACT",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "LA8ISO6937",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "JA16VMS",
+    "DISPLAY_NAME" : "EUC-JP",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "JA16EUC",
+    "DISPLAY_NAME" : "EUC-JP",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "JA16EUCYEN",
+    "DISPLAY_NAME" : "EUC-JP",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "JA16SJIS",
+    "DISPLAY_NAME" : "SHIFT_JIS",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "JA16DBCS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "JA16SJISYEN",
+    "DISPLAY_NAME" : "SHIFT_JIS",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "JA16EBCDIC930",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "JA16MACSJIS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "JA16EUCTILDE",
+    "DISPLAY_NAME" : "EUC-JP",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "JA16SJISTILDE",
+    "DISPLAY_NAME" : "SHIFT_JIS",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "KO16KSC5601",
+    "DISPLAY_NAME" : "EUC-KR",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "KO16DBCS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "KO16KSCCS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "KO16MSWIN949",
+    "DISPLAY_NAME" : "EUC-KR",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "ZHS16CGB231280",
+    "DISPLAY_NAME" : "GBK",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "ZHS16MACCGB231280",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "ZHS16GBK",
+    "DISPLAY_NAME" : "GBK",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "ZHS16DBCS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "ZHS32GB18030",
+    "DISPLAY_NAME" : "GB18030",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "ZHT32EUC",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "ZHT32SOPS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "ZHT16DBT",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "ZHT32TRIS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "ZHT16DBCS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "ZHT16BIG5",
+    "DISPLAY_NAME" : "BIG5",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "ZHT16CCDC",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "ZHT16MSWIN950",
+    "DISPLAY_NAME" : "BIG5",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "ZHT16HKSCS",
+    "DISPLAY_NAME" : "BIG5-HKSCS",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AL24UTFFSS",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "UTF8",
+    "DISPLAY_NAME" : "UTF-8",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "UTFE",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "AL32UTF8",
+    "DISPLAY_NAME" : "UTF-8",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "ZHT16HKSCS31",
+    "DISPLAY_NAME" : "BIG5-HKSCS",
+    "IS_DEPRECATED" : "N"
+  }, {
+    "CHARSET_NAME" : "JA16EUCFIXED",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "JA16SJISFIXED",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "JA16DBCSFIXED",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "KO16KSC5601FIXED",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "KO16DBCSFIXED",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "ZHS16CGB231280FIXED",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "ZHS16GBKFIXED",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "ZHS16DBCSFIXED",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "ZHT32EUCFIXED",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "ZHT32TRISFIXED",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "ZHT16DBCSFIXED",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "ZHT16BIG5FIXED",
+    "DISPLAY_NAME" : null,
+    "IS_DEPRECATED" : "Y"
+  }, {
+    "CHARSET_NAME" : "AL16UTF16",
+    "DISPLAY_NAME" : "UTF-16BE",
+    "IS_DEPRECATED" : "N"
+  } ]
+}

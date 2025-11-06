@@ -16,13 +16,9 @@ public class EmpresaController {
 
     @PostMapping
     public ResponseEntity<Empresa> cadastrarEmpresa(@RequestBody Empresa empresa) {
-        // Delega a lógica de salvar para o service
+        // lógica de salvar para o service
         Empresa novaEmpresa = empresaService.salvarEmpresa(empresa);
         // Retorna 201 Created com a nova empresa no corpo da resposta
         return ResponseEntity.status(HttpStatus.CREATED).body(novaEmpresa);
     }
-
-    // Você pode adicionar outros endpoints aqui depois, como:
-    // @GetMapping("/{id}")
-    // public ResponseEntity<Empresa> buscarEmpresa(@PathVariable Long id) { ... }
 }

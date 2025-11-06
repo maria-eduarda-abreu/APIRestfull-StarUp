@@ -1,0 +1,16 @@
+{
+  "name" : "ANONYMOUS",
+  "SEQUENCES" : [ ],
+  "VIEWS" : [ ],
+  "DBLINKS" : [ ],
+  "MATERIALIZED_VIEWS" : [ ],
+  "CLUSTERS" : [ ],
+  "DIMENSIONS" : [ ],
+  "SYNONYMS" : [ ],
+  "PACKAGES" : [ ],
+  "PROCEDURES" : [ ],
+  "FUNCTIONS" : [ ],
+  "TABLES" : [ ],
+  "DATABASE_TRIGGERS" : [ ],
+  "TYPES" : [ ]
+}
